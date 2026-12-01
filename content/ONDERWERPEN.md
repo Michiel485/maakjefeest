@@ -2,7 +2,6 @@
 
 Het bovenste onderwerp is het volgende artikel (nieuwe artikelen komen in `content/tips/`). Na publicatie: regel verwijderen en, als er ideeën bijkomen, onderaan toevoegen. Zoekwoorden zijn indicatief (Nederlandse zoekintentie).
 
-0. **Trouwuitnodiging maken: digitaal of papier, stappenplan.** Zoekwoord: trouwuitnodiging maken, uitnodiging bruiloft maken, uitnodiging bruiloft digitaal. Van tekst tot verzending, kosten vergeleken, wanneer papier toch wint.
 1. **Trouwwebsite kosten: wat betaal je en wat krijg je in 2026?** Zoekwoord: trouwwebsite kosten, trouwwebsite prijs. Eerlijke vergelijking van gratis tools, abonnementen en eenmalige prijzen; wat je nodig hebt en wat niet. Let op: sinds 9 sep 2026 zijn er drie pakketten (15, 25 en 49,99).
 2. **Gastenlijst maken voor je bruiloft: stappenplan en valkuilen.** Zoekwoord: gastenlijst bruiloft maken. Daggasten vs avondgasten, plus-ones, kinderen, hoe je aantallen bijhoudt.
 3. **Dresscode communiceren op je bruiloft: voorbeelden per stijl.** Zoekwoord: dresscode bruiloft uitleggen, dresscode voorbeelden bruiloft. Met voorbeeldteksten voor de trouwwebsite.
